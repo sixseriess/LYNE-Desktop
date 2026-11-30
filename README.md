@@ -4,7 +4,7 @@
 
 **Modern desktop music streaming player with syllable-synced lyrics and reactive dynamic visuals.**
 
-[![CI](https://img.shields.io/github/actions/workflow/status/sixseriess/LYNE-MUSIC-APP---s1x/ci.yml?branch=main&style=flat-square&label=CI&labelColor=0d0d10&logo=githubactions&logoColor=white)](https://github.com/sixseriess/LYNE-MUSIC-APP---s1x/actions/workflows/ci.yml) [![Release](https://img.shields.io/github/v/release/sixseriess/LYNE-MUSIC-APP---s1x?style=flat-square&label=release&labelColor=0d0d10&color=7a4dff)](https://github.com/sixseriess/LYNE-MUSIC-APP---s1x/releases/latest) [![Downloads](https://img.shields.io/github/downloads/sixseriess/LYNE-MUSIC-APP---s1x/total?style=flat-square&label=downloads&labelColor=0d0d10&color=4d71ff)](https://github.com/sixseriess/LYNE-MUSIC-APP---s1x/releases) [![Platforms](https://img.shields.io/badge/platforms-Windows%20·%20macOS%20·%20Linux-2ec4b6?style=flat-square&labelColor=0d0d10)](https://github.com/sixseriess/LYNE-MUSIC-APP---s1x/releases/latest) [![Discussions](https://img.shields.io/github/discussions/sixseriess/LYNE-MUSIC-APP---s1x?style=flat-square&label=discussions&labelColor=0d0d10&color=3ddc97)](https://github.com/sixseriess/LYNE-MUSIC-APP---s1x/discussions) [![Discord](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fdiscord.com%2Fapi%2Fv10%2Finvites%2FWtzrU9ERbN%3Fwith_counts%3Dtrue&query=%24.approximate_member_count&suffix=%20members&label=discord&style=flat-square&labelColor=0d0d10&color=5865f2&logo=discord&logoColor=white)](https://discord.gg/WtzrU9ERbN) [![License](https://img.shields.io/badge/license-source--available-534dff?style=flat-square&labelColor=0d0d10)](./LICENSE)
+[![CI](https://img.shields.io/github/actions/workflow/status/sixseriess/LYNE-Desktop/ci.yml?branch=main&style=flat-square&label=CI&labelColor=0d0d10&logo=githubactions&logoColor=white)](https://github.com/sixseriess/LYNE-Desktop/actions/workflows/ci.yml) [![Release](https://img.shields.io/github/v/release/sixseriess/LYNE-Desktop?style=flat-square&label=release&labelColor=0d0d10&color=7a4dff)](https://github.com/sixseriess/LYNE-Desktop/releases/latest) [![Downloads](https://img.shields.io/github/downloads/sixseriess/LYNE-Desktop/total?style=flat-square&label=downloads&labelColor=0d0d10&color=4d71ff)](https://github.com/sixseriess/LYNE-Desktop/releases) [![Platforms](https://img.shields.io/badge/platforms-Windows%20·%20macOS%20·%20Linux-2ec4b6?style=flat-square&labelColor=0d0d10)](https://github.com/sixseriess/LYNE-Desktop/releases/latest) [![Discussions](https://img.shields.io/github/discussions/sixseriess/LYNE-Desktop?style=flat-square&label=discussions&labelColor=0d0d10&color=3ddc97)](https://github.com/sixseriess/LYNE-Desktop/discussions) [![Discord](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fdiscord.com%2Fapi%2Fv10%2Finvites%2FWtzrU9ERbN%3Fwith_counts%3Dtrue&query=%24.approximate_member_count&suffix=%20members&label=discord&style=flat-square&labelColor=0d0d10&color=5865f2&logo=discord&logoColor=white)](https://discord.gg/WtzrU9ERbN) [![License](https://img.shields.io/badge/license-source--available-534dff?style=flat-square&labelColor=0d0d10)](./LICENSE)
 
 [Preview](#preview) • [Architecture](#architecture) • [Getting Started](#getting-started) • [Building](#building) • [Docs](#docs) • [Contributing](#contributing) • [License](#license)
 
@@ -85,8 +85,8 @@ LYNE/desktop/
 ### Setup
 
 ```bash
-git clone https://github.com/sixseriess/LYNE-MUSIC-APP---s1x.git
-cd desktop
+git clone https://github.com/sixseriess/LYNE-Desktop.git
+cd LYNE-Desktop
 pnpm install
 ```
 
@@ -142,7 +142,7 @@ The macOS build produces `x64` (Intel) and `arm64` (Apple Silicon) packages. To 
 
 ## Contributing
 
-Bug fixes, small features, translations and docs fixes are welcome. Read [CONTRIBUTING.md](./CONTRIBUTING.md) and [AGENTS.md](./AGENTS.md) before you open a pull request, and report bugs with the [issue forms](https://github.com/sixseriess/LYNE-MUSIC-APP---s1x/issues/new/choose). Questions and ideas go to [Discussions](https://github.com/sixseriess/LYNE-MUSIC-APP---s1x/discussions), security issues to [SECURITY.md](./SECURITY.md). The [license](./LICENSE) limits what a fork is allowed to do.
+Bug fixes, small features, translations and docs fixes are welcome. Read [CONTRIBUTING.md](./CONTRIBUTING.md) and [AGENTS.md](./AGENTS.md) before you open a pull request, and report bugs with the [issue forms](https://github.com/sixseriess/LYNE-Desktop/issues/new/choose). Questions and ideas go to [Discussions](https://github.com/sixseriess/LYNE-Desktop/discussions), security issues to [SECURITY.md](./SECURITY.md). The [license](./LICENSE) limits what a fork is allowed to do.
 
 ---
 
