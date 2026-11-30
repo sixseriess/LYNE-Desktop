@@ -5,8 +5,8 @@ should go.
 
 All paths below are under Electron's `userData` folder:
 
-| OS      | `userData`                                                      |
-| ------- | --------------------------------------------------------------- |
+| OS      | `userData`                                                     |
+| ------- | -------------------------------------------------------------- |
 | Linux   | `~/.config/@liner/client` (dev) or `~/.config/LYNE` (packaged) |
 | Windows | `%APPDATA%\LYNE`                                               |
 | macOS   | `~/Library/Application Support/LYNE`                           |
@@ -31,7 +31,7 @@ played tracks are evicted (`src/shared/storage/audioCache.ts`).
 
 | Path                               | Holds                                          | Code                               |
 | ---------------------------------- | ---------------------------------------------- | ---------------------------------- |
-| `auth/session.json`                | LYNE session, encrypted with `safeStorage`    | `electron/auth-session-store.ts`   |
+| `auth/session.json`                | LYNE session, encrypted with `safeStorage`     | `electron/auth-session-store.ts`   |
 | `auth/youtube-session.json`        | YouTube account tokens, encrypted the same way | `electron/auth-session-ipc.ts`     |
 | `local-tracks/library.json`        | Index of imported audio files                  | `electron/local-tracks/library.ts` |
 | `local-tracks/audio/<hash>.<ext>`  | Copies of imported audio files                 | same                               |
