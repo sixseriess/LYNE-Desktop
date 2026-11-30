@@ -1,9 +1,5 @@
 import type { ReactNode } from "react";
-import {
-  DiscordFill,
-  GithubFill,
-  World2Line,
-} from "@mingcute/react";
+import { DiscordFill, GithubFill, World2Line } from "@mingcute/react";
 import { useTranslation } from "@/languages";
 
 interface AboutLink {
