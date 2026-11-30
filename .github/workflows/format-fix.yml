@@ -50,3 +50,5 @@ jobs:
 
       - name: Verify formatting
         run: pnpm exec prettier --check docs/PRIVACY.md docs/STORAGE.md src/features/settings/ui/tabs/AboutTabLinks.tsx src/features/settings/ui/tabs/DiscordTab.tsx
+
+# Re-triggered after this workflow was added to the default branch.
