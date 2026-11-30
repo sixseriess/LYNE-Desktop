@@ -1,6 +1,8 @@
 <div align="center">
 
-# LYNE
+LYNE IS A SIMILLAIR COPY OF LINER ALL CREDITS TO LINER AND THEIR TEAM.
+
+# LYNE 
 
 **Modern desktop music streaming player with syllable-synced lyrics and reactive dynamic visuals.**
 
