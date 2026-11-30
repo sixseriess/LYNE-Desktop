@@ -42,13 +42,13 @@ export function AboutTab({ searchQuery }: { searchQuery?: string }) {
           <img
             src={logo}
             alt=""
-            width={45}
-            height={35}
-            className="theme-logo h-[34px] w-auto"
+            width={100}
+            height={30}
+            className="theme-logo h-[30px] w-auto"
             draggable={false}
           />
           <span className="font-montserrat text-[22px] font-[700] leading-none text-text-primary">
-            {t("settings.about.liner")}
+            LYNE
           </span>
         </div>
         <span className="inline-flex h-[34px] items-center gap-[8px] rounded-full bg-fill-hover px-[14px] text-label font-[600] text-text-primary select-none">
