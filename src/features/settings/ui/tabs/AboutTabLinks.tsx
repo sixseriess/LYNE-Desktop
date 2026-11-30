@@ -28,13 +28,13 @@ export function AboutTabLinks() {
     },
     {
       id: "github",
-      url: "https://github.com/sixseriess/LYNE-MUSIC-APP---s1x",
+      url: "https://github.com/sixseriess/LYNE-Desktop",
       label: t("settings.about.github"),
       icon: <GithubFill size={17} />,
     },
     {
       id: "website",
-      url: "https://github.com/sixseriess/LYNE-MUSIC-APP---s1x",
+      url: "https://github.com/sixseriess/LYNE-Desktop",
       label: t("settings.about.website"),
       icon: <World2Line size={17} />,
     },
