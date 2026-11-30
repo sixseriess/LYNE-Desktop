@@ -29,7 +29,8 @@
     "electron:build:linux": "tsc -b && vite build && electron-builder --linux",
     "electron:build:win": "tsc -b && vite build && electron-builder --win",
     "electron:build:staging": "tsc -b && vite build --mode staging && electron-builder --win --publish never -c.appId=com.sixseriess.lyne.staging -c.productName=\"LYNE Staging\" -c.nsis.shortcutName=\"LYNE Staging\"",
-    "electron:build:mac": "tsc -b && vite build && electron-builder --mac"
+    "electron:build:mac": "tsc -b && vite build && electron-builder --mac",
+    "electron:build:win:artifact": "tsc -b && vite build && electron-builder --win --publish never"
   },
   "build": {
     "appId": "com.sixseriess.lyne",
