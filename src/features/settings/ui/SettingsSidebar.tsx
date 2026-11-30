@@ -104,7 +104,7 @@ export function SettingsSidebar<T extends string>({
             label={t("settings.docs")}
             onClick={() =>
               openExternal(
-                "https://github.com/sixseriess/LYNE-MUSIC-APP---s1x",
+                "https://github.com/sixseriess/LYNE-Desktop",
               )
             }
           />
