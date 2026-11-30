@@ -102,7 +102,9 @@ export function SettingsSidebar<T extends string>({
           <NavItem
             icon={Book2}
             label={t("settings.docs")}
-            onClick={() => openExternal("https://github.com/sixseriess/LYNE-Desktop")}
+            onClick={() =>
+              openExternal("https://github.com/sixseriess/LYNE-Desktop")
+            }
           />
           <NavItem
             icon={QuestionCircle}
